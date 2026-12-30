@@ -2,7 +2,7 @@ import { useState } from "react";
 
 // Replace this with Vadivel's live Render URL once deployed:
 // e.g. "https://briefready-backend.onrender.com/analyze"
-const API_URL = "http://127.0.0.1:8000/analyze";
+const API_URL = "https://briefready-nexra.onrender.com/analyze";
 
 const SAMPLE_MESSAGE =
   "Hi, I need a modern website for my bakery ASAP. Should look clean and have a menu page and contact form.";
