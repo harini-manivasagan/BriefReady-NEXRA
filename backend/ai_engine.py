@@ -94,7 +94,7 @@ def analyze_brief(raw_message: str) -> dict:
     Main function called by Vadivel's FastAPI /analyze endpoint.
     """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=f"Client message:\n{raw_message}",
         config=types.GenerateContentConfig(
             system_instruction=SYSTEM_PROMPT,
